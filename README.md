@@ -1,82 +1,31 @@
-# Practice Projects and Data Science Repository
+# Data Science Practice & Guided Projects
 
-## Welcome!
+A collection of learning notebooks covering Python, numerical computing, sales analysis, and text classification. The repository records practice work and guided exercises that build the foundations used in my larger analytics and AI projects.
 
-Welcome to my **Practice Projects and Data Science Repository**! This repository is a collection of projects I’ve worked on to enhance my skills in data science, machine learning, and related fields. Here, you’ll find various practice projects that cover a range of topics, techniques, and tools commonly used in the data science domain.
+## Notebook guide
 
----
+| Notebook | Focus |
+| --- | --- |
+| [DataSciencePrac.ipynb](DataSciencePrac.ipynb) | General data science and Python practice |
+| [numpyprac.ipynb](numpyprac.ipynb) | NumPy exercises |
+| [SalesDataAnalysis.ipynb](SalesDataAnalysis.ipynb) | Sales data exploration and pandas analysis |
+| [PositiveOrNegativeReviewModelPractice.ipynb](PositiveOrNegativeReviewModelPractice.ipynb) | Review sentiment classification using TF-IDF and several classifiers |
 
-## Technologies Used
+The sentiment exercise compares Linear SVM, decision tree, and Naive Bayes models, inspects class-level F1, and explores a small parameter search. It is explicitly a guided practice project.
 
-This repository leverages the following technologies and tools:
+## Run locally
 
-- **Python**: Core programming language for data manipulation and analysis.
-- **SQL**: For querying and managing structured data.
-- **Power BI**: For creating interactive visualizations and dashboards.
-- **Jupyter Notebook**: For documenting and executing code interactively.
-- **Pandas**: For data manipulation and analysis.
-- **NumPy**: For numerical computing.
-- **Scikit-learn**: For implementing machine learning models.
-- **Matplotlib**: For data visualization.
-- **Seaborn**: For enhanced statistical visualizations.
-- **PyTorch**: For deep learning models and frameworks.
-- **TensorFlow**: For building and deploying machine learning applications.
+```bash
+git clone https://github.com/AntBap23/practice-guided-projects.git
+cd practice-guided-projects
+python3 -m venv .venv
+source .venv/bin/activate
+pip install jupyterlab pandas numpy matplotlib seaborn scikit-learn
+jupyter lab
+```
 
----
+Review each notebook's imports and file paths before executing it. Dependencies are not currently pinned in a shared environment file. The sentiment notebook references `Books_small_10000.json`, which is not included; obtain the appropriate source data separately. Some sales input files are available under [practice data sets/](practice%20data%20sets/).
 
-## Projects Included
+## Scope
 
-### 1. **Exploratory Data Analysis (EDA)**
-- Objective: Analyze datasets to uncover patterns, trends, and insights.
-- Tools: Python, Pandas, Matplotlib, Seaborn.
-
-### 2. **Machine Learning Models**
-- Objective: Build and evaluate predictive models for real-world datasets.
-- Techniques: Regression, classification, clustering.
-- Tools: Scikit-learn, TensorFlow, PyTorch.
-
-### 3. **Data Visualization Dashboards**
-- Objective: Create interactive dashboards to communicate insights effectively.
-- Tools: Power BI, Matplotlib, Seaborn.
-
-### 4. **Deep Learning Applications**
-- Objective: Implement neural networks for tasks like image and text analysis.
-- Tools: PyTorch, TensorFlow.
-
-### 5. **SQL Projects**
-- Objective: Query datasets for business and data science applications.
-- Tools: SQL.
-
----
-
-## How to Use This Repository
-
-1. **Clone the Repository**:
-   ```bash
-   git clone https://github.com/AntBap23/practice-guided-projects.git
-   cd practice-guided-projects
-   ```
-
-2. **Explore Individual Projects**:
-   Each project has its own folder with:
-   - A README file explaining the project.
-   - Jupyter Notebooks or scripts.
-   - Datasets (if applicable).
-
-3. **Run the Code**:
-   Open Jupyter Notebook or run the scripts in your Python environment.
-
----
-
-## Contributions
-Contributions are welcome! Feel free to fork this repository, create a branch, and submit a pull request with your enhancements.
-
----
-
-## Contact
-For questions or feedback, reach out via [GitHub](https://github.com/AntBap23).
-
----
-
-## License
-This project is licensed under the [MIT License](LICENSE).
+These are study artifacts with saved notebook outputs, rather than independently packaged or production-deployed applications. Results reflect the exercises' original data splits and should not be treated as general performance claims.
